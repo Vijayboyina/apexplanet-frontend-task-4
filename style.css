@@ -1,0 +1,128 @@
+/* GLOBAL */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins;}
+body{background:#f4f4f4;color:#222;}
+
+nav{
+background:#111;padding:15px;
+display:flex;justify-content:center;gap:30px;
+}
+nav a{
+color:white;text-decoration:none;font-size:18px;
+padding:8px 15px;border-radius:5px;cursor:pointer;
+}
+nav a:hover{background:#ff8800;}
+
+section{display:none;padding:30px;}
+.active{display:block;}
+
+.center{text-align:center;margin-bottom:20px;}
+
+/* ===== HOME PAGE ===== */
+.home-buttons{
+display:flex;justify-content:center;
+gap:20px;margin-top:40px;
+}
+.home-buttons button{
+padding:15px 25px;background:#ff6600;color:white;
+border:none;border-radius:8px;font-size:18px;cursor:pointer;
+}
+.home-buttons button:hover{background:#ff8800;}
+
+/* ===== PORTFOLIO NEW DESIGN ===== */
+
+.portfolio-container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.about-box h1{
+font-size:35px;
+margin-bottom:10px;
+}
+.about-box span{
+color:#ff8800;
+}
+.bio{
+font-size:17px;
+line-height:1.6;
+margin-bottom:25px;
+}
+
+.sec-title{
+margin-top:30px;
+margin-bottom:10px;
+font-size:24px;
+color:#ff6600;
+}
+
+/* SKILLS */
+.skills-box{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin-bottom:20px;
+}
+.skills-box span{
+background:#ff8800;
+color:white;
+padding:8px 15px;
+border-radius:20px;
+font-size:14px;
+}
+
+/* PROJECTS */
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+.project-card{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 10px #ccc;
+}
+.project-card h3{
+margin-bottom:10px;
+}
+
+/* CONTACT */
+.contact-box{
+margin-top:15px;
+font-size:16px;
+line-height:1.5;
+}
+
+
+/* ===== TO-DO LIST ===== */
+.todo-box{
+background:white;width:350px;margin:auto;padding:20px;
+border-radius:10px;box-shadow:0 0 10px #aaa;
+}
+.todo-box input{
+width:70%;padding:10px;border:1px solid #ccc;border-radius:5px;
+}
+.todo-box button{
+padding:10px;background:#0e0e0e;color:white;
+border:none;border-radius:5px;cursor:pointer;
+}
+ul li{
+background:#eee;margin-top:10px;padding:10px;border-radius:5px;
+display:flex;justify-content:space-between;
+}
+
+/* ===== PRODUCTS ===== */
+.controls{
+display:flex;justify-content:center;gap:20px;margin-bottom:20px;
+}
+select{padding:10px;border-radius:5px;}
+
+.product-container{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+.card{
+background:white;padding:15px;border-radius:10px;
+box-shadow:0 0 10px #ddd;
+}

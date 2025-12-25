@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All In One Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<a onclick="show('home')">Home</a>
+<a onclick="show('portfolio')">Portfolio</a>
+<a onclick="show('todo')">To-Do App</a>
+<a onclick="show('products')">Products</a>
+</nav>
+
+<!-- HOME PAGE -->
+<section id="home" class="active">
+<h1 class="center">Welcome to All-in-One Project</h1>
+<p class="center">Choose any project to get started</p>
+
+<div class="home-buttons">
+<button onclick="show('portfolio')">Portfolio Website</button>
+<button onclick="show('todo')">To-Do App</button>
+<button onclick="show('products')">Product Filter App</button>
+</div>
+</section>
+
+<section id="portfolio">
+<div class="portfolio-container">
+
+    <!-- ABOUT -->
+    <div class="about-box">
+        <h1>Hi, I'm <span>Vijay Simha Reddy</span></h1>
+        <p class="bio">
+         <p class="bio">
+          I am a beginner <b>Full Stack Developer</b> and 
+          <b>Cyber Security learner</b>, currently studying B.Tech CSE 
+          (Cyber Security). I’m learning the basics of ethical hacking, 
+          network security, and secure coding while building simple and 
+          creative web applications.
+          </p>
+        </p>
+    </div>
+
+    <!-- SKILLS -->
+    <h2 class="sec-title">Skills</h2>
+    <div class="skills-box">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React.js</span>
+        <span>Python</span>
+        <span>Cyber Security</span>
+        <span>Git & GitHub</span>
+    </div>
+
+    <!-- PROJECTS -->
+    <h2 class="sec-title">My Projects</h2>
+    <div class="project-grid">
+        <div class="project-card">
+            <h3>Cyber Carnival Quiz App</h3>
+            <p>A quiz application based on GK, Current Affairs, 
+            and Cyber Security concepts.</p>
+        </div>
+        
+
+        <div class="project-card">
+            <h3>Intern Portal</h3>
+            <p>A full-stack portal for interns with login system, 
+            dashboard, and reward tracking.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>To-Do App with LocalStorage</h3>
+            <p>A simple task manager that stores tasks even after page reloads.</p>
+        </div>
+
+        
+    </div>
+
+    <!-- CONTACT -->
+    <h2 class="sec-title">Contact</h2>
+    <div class="contact-box">
+        <p>📧 Email: vijay@gmail.com</p>
+        <p>📱 Phone: 9292929292</p>
+        <p>🔗 LinkedIn: linkedin.com/in/vijay</p>
+    </div>
+
+</div>
+</section>
+
+
+<!-- To-Do List Section -->
+<section id="todo">
+<h2 class="center">To-Do List (LocalStorage)</h2>
+<div class="todo-box">
+<input type="text" id="taskInput" placeholder="Add a new task...">
+<button onclick="addTask()">Add</button>
+<ul id="taskList"></ul>
+</div>
+</section>
+
+<!-- Product Filter Section -->
+<section id="products">
+<h2 class="center">Product Filtering & Sorting</h2>
+
+<div class="controls">
+<select id="category" onchange="applyFilters()">
+<option value="all">All</option>
+<option value="electronics">Electronics</option>
+<option value="clothing">Clothing</option>
+<option value="shoes">Shoes</option>
+</select>
+
+<select id="sort" onchange="applyFilters()">
+<option value="none">Sort By</option>
+<option value="priceLow">Price: Low → High</option>
+<option value="priceHigh">Price: High → Low</option>
+<option value="rating">Rating</option>
+</select>
+</div>
+
+<div class="product-container" id="productList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
